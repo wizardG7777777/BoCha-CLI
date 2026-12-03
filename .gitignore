@@ -5,3 +5,6 @@
 /bocha
 *.test
 .DS_Store
+
+# Local HTML snapshots of the upstream Bocha reference pages
+/bocha_reference/*.html
