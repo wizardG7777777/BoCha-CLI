@@ -1,0 +1,32 @@
+# 博查AI开放平台
+
+> 本文件由构建阶段根据 docs.json 的公开导航自动生成。请先从下方索引选择页面，再读取对应的 Markdown 文件。
+
+## 文档索引
+
+- [快速开始](https://docs.bocha.cn/guides/quickstart.md)：只需完成以下 2 个步骤，即可在几分钟内将博查搜索能力嵌入您的业务系统或智能体。
+- [产品速览](https://docs.bocha.cn/guides/product-overview.md)：博查搜索 API 产品矩阵、开发者工具、生态集成与云市场的能力总览。
+- [常见问题](https://docs.bocha.cn/guides/faq.md)：账号开通、认证、登录、注销等操作说明，以及发票申请、账单查询等快捷解答。
+- [Web Search](https://docs.bocha.cn/api/web-search.md)：Web Search 接口的请求参数、响应字段与调用示例。
+- [AI Search](https://docs.bocha.cn/api/ai-search.md)：AI Search 接口的请求参数、流式响应、模态卡字段与调用示例。
+- [Bocha Jev](https://docs.bocha.cn/api/bocha-jev.md)：Bocha Jev 结构化决策接口的接入信息、请求参数、响应格式与示例。
+- [余额查询](https://docs.bocha.cn/api/fund-remaining.md)：余额查询接口的请求方式、响应字段与调用示例。
+- [MCP](https://docs.bocha.cn/tools/mcp.md)：通过MCP插件的形式，将博查搜索接入支持工具调用的Agent客户端。
+- [Skills](https://docs.bocha.cn/tools/skills.md)：把博查联网搜索能力以 Skill 形式安装到您的智能体，让回答自带实时信息与来源链接。
+- [DeepSeek Harness](https://docs.bocha.cn/integrations/deepseek-harness.md)：在 DeepSeek Harness 中配置并调用博查搜索。
+- [Trae Work](https://docs.bocha.cn/integrations/trae-work.md)：在 Trae Work 中接入博查搜索，为智能体补充实时信息。
+- [豆包工作](https://docs.bocha.cn/integrations/doubao-work.md)：在豆包工作中以 Skill 的形式调用博查 Web Search 与 AI Search。
+- [阿里云云市场](https://docs.bocha.cn/integrations/aliyun.md)：在阿里云云市场开通博查搜索、获取 AppCode 并完成接口调试。
+- [火山方舟](https://docs.bocha.cn/integrations/volcengine.md)：通过火山方舟 Managed Agents 或 Responses API 接入博查搜索。
+- [华为云云商店](https://docs.bocha.cn/integrations/huaweicloud.md)：在华为云云商店选购博查搜索，获取密钥后即可将其配置到您的AI应用。
+- [Dify](https://docs.bocha.cn/integrations/dify.md)：在 Dify 中安装博查插件、配置 API Key 并接入工作流。
+- [n8n](https://docs.bocha.cn/integrations/n8n.md)：可通过MCP的形式，将博查搜索接入 n8n 平台。
+- [支付宝 A2A](https://docs.bocha.cn/integrations/alipay.md)：在 Agent 中通过博查搜索 Skill 联网，并基于支付宝 A2A 实现按次即用即付。
+- [错误码](https://docs.bocha.cn/error-codes.md)：博查搜索 API 的 HTTP 状态码、错误原因与处理建议。
+- [出口IP](https://docs.bocha.cn/export-ip.md)：博查搜索服务出口 IP 地址白名单，用于企业防火墙或云环境安全加白配置，保障 AI 联网流量正常通行。
+- [Web Search](https://docs.bocha.cn/api-reference/web-search.md)：从全网搜索网页信息和链接，返回适合 AI 使用的准确结果与完整摘要。
+- [AI Search](https://docs.bocha.cn/api-reference/ai-search.md)：搜索并回答用户问题，返回网页、图片、多模态参考源、总结答案和追问问题。
+- [Bocha Jev](https://docs.bocha.cn/api-reference/bocha-jev.md)：根据共享上下文，为候选选择、等级评分或真假判断返回结构化决策结果。
+- [余额查询](https://docs.bocha.cn/api-reference/fund-remaining.md)：实时查询当前账户的可用余额。
+- [定价](https://docs.bocha.cn/pricing.md)：博查AI开放平台的计费方式与用量限制。
+- [产品更新](https://docs.bocha.cn/changelog.md)：博查搜索功能迭代与规范更新记录（按时间倒序排列）。

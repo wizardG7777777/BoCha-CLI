@@ -1,0 +1,7 @@
+.env
+.env.*
+.kimi-code/
+/dist/
+/bocha
+*.test
+.DS_Store
