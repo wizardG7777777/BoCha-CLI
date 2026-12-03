@@ -2,6 +2,8 @@
 
 BochaCLI 0.1.0 是直接调用博查 API 的 Go 命令行工具，支持网页搜索、AI 搜索、语义重排、Jev 决策和余额查询。
 
+Agent 使用本项目时，可以从 [BochaCLI Skill](.agents/skills/bocha-cli/SKILL.md) 进入。[任务选型](.agents/skills/bocha-cli/references/best_practise.md)按交付物选择功能，[命令目录](.agents/skills/bocha-cli/references/cli_usage.md)按子命令查参数和结果字段。
+
 ## 构建
 
 在 macOS 上使用 Go 1.27.2 和 Make。项目通过 `.go-version` 和 `go.mod` 记录版本，Make 会检查本地编译器的补丁版本。
