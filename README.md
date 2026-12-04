@@ -16,6 +16,27 @@ make release    # 生成 macOS、Linux、Windows 的 amd64 和 arm64 二进制
 
 从 `dist` 选择目标系统与 CPU 架构匹配的文件。macOS 和 Linux 可将其重命名为 `bocha`，Windows 使用 `bocha.exe`。复制到目标机器即可运行，目标机器无需安装 Go。下文示例假设可执行文件在 PATH 中，本机构建后也可直接运行 `./dist/bocha --help`。
 
+## 自动检查与 GitHub Release
+
+[Build and release 工作流](.github/workflows/release.yml) 在 PR 和推送到 `main` 时自动运行。Linux、macOS、Windows 三个原生 runner 各自执行 `go vet`、单测、构建及离线启动检查。Linux runner 另外执行一次 `make release`，交叉编译六个目标。测试使用本地模拟服务或虚构凭据，仓库无需配置博查密钥。
+
+| 下载目标 | amd64 | arm64 |
+| --- | --- | --- |
+| macOS | Intel Mac | Apple Silicon，如 M3 Max |
+| Linux | x86-64 服务器或 PC | ARM64 服务器或设备 |
+| Windows | Intel / AMD 64 位 PC | Windows on Arm |
+
+macOS、Linux 下载 `.tar.gz`，解压得到 `bocha`；Windows 下载 `.zip`，解压得到 `bocha.exe`。每次构建在 Actions 的 `bocha-packages` artifact 中提供六个压缩包和 `SHA256SUMS`。从同一目录校验全部下载文件可用 `sha256sum -c SHA256SUMS`，macOS 也可用 `shasum -a 256 -c SHA256SUMS`。
+
+已有标签也能使用后来加入 `main` 的工作流。下面两条命令分别用于试构建和正式发布，按目的选一条：
+
+```sh
+gh workflow run release.yml --ref main -f tag=v0.1.0
+gh workflow run release.yml --ref main -f tag=v0.1.0 -f publish=true
+```
+
+对于后续版本，在待发布提交中更新 CLI 的版本号，推送匹配的 `v<版本号>` 标签即可触发正式发布。工作流只在三个系统验证成功、可执行文件版本与标签匹配、附件校验通过后创建 Release，并上传同一次构建的产物。
+
 ## 配置凭据
 
 ```sh
